@@ -1,14 +1,14 @@
 {
-  "lastUpdated": "2026-12-01T01:31:19Z",
+  "lastUpdated": "2026-12-02T01:45:19Z",
   "players": [
     {
       "username": "Udhay_dev",
       "easy": 56,
-      "medium": 110,
+      "medium": 111,
       "hard": 8,
-      "total": 174,
+      "total": 175,
       "streak": 30,
-      "activeDays": 126,
+      "activeDays": 127,
       "calendar": {
         "1770422400": 1,
         "1772755200": 38,
@@ -135,7 +135,8 @@
         "1793750400": 6,
         "1794528000": 7,
         "1794873600": 4,
-        "1795132800": 17
+        "1795132800": 17,
+        "1796083200": 9
       }
     },
     {
@@ -515,8 +516,8 @@
     },
     {
       "username": "kumarvishwansh",
-      "easy": 105,
-      "medium": 162,
+      "easy": 104,
+      "medium": 163,
       "hard": 38,
       "total": 305,
       "streak": 22,
@@ -672,8 +673,8 @@
     },
     {
       "username": "abisheksalaria",
-      "easy": 241,
-      "medium": 415,
+      "easy": 240,
+      "medium": 416,
       "hard": 60,
       "total": 716,
       "streak": 162,
@@ -896,8 +897,8 @@
     },
     {
       "username": "Anky_leet",
-      "easy": 178,
-      "medium": 198,
+      "easy": 177,
+      "medium": 199,
       "hard": 34,
       "total": 410,
       "streak": 90,
