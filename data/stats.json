@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T06:00:21Z",
+  "lastUpdated": "2027-01-01T19:37:31Z",
   "players": [
     {
       "username": "Udhay_dev",
@@ -8,8 +8,9 @@
       "hard": 8,
       "total": 191,
       "streak": 30,
-      "activeDays": 148,
+      "activeDays": 149,
       "calendar": {
+        "1798761600": 1,
         "1770422400": 1,
         "1772755200": 38,
         "1773619200": 17,
@@ -677,10 +678,9 @@
       "medium": 416,
       "hard": 60,
       "total": 717,
-      "streak": 146,
-      "activeDays": 195,
+      "streak": 145,
+      "activeDays": 194,
       "calendar": {
-        "1767225600": 7,
         "1767312000": 17,
         "1767398400": 14,
         "1767484800": 9,
@@ -883,10 +883,9 @@
       "medium": 199,
       "hard": 34,
       "total": 410,
-      "streak": 85,
-      "activeDays": 134,
+      "streak": 84,
+      "activeDays": 133,
       "calendar": {
-        "1767225600": 5,
         "1767312000": 6,
         "1767398400": 14,
         "1767484800": 9,
